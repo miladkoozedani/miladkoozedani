@@ -26,7 +26,7 @@
 
 ###
 
-<h1 align="center">👋 Hi , I'm miladkoozedani</h1>
+<h1 align="center">👋 Hi , I'm milad</h1>
 
 <!-- TODO: replace the display name above with your real first name -->
 
